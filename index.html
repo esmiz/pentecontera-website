@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pentecóntera | Inversión y gestión patrimonial</title>
-  <meta name="description" content="Pentecóntera es una firma de inversión y gestión patrimonial. Conoce su trayectoria con Acilia, PascalBox, ArithConcepts y WeAreMexikans.">
+  <meta name="description" content="Pentecóntera es una firma de inversión y gestión patrimonial. Fundó Acilia y Arith Concepts y participa en PascalBox y We Are Mexikans.">
   <meta property="og:title" content="Pentecóntera | Inversión y gestión patrimonial">
-  <meta property="og:description" content="Conoce la trayectoria de inversión de Pentecóntera con Acilia, PascalBox, ArithConcepts y WeAreMexikans.">
+  <meta property="og:description" content="Pentecóntera fundó Acilia y Arith Concepts y participa en PascalBox y We Are Mexikans.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta property="og:url" content="https://pentecontera.com/">
@@ -32,7 +32,7 @@
       font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
     }
 
-    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3, h4, p { margin: 0; }
     a { color: inherit; text-underline-offset: .22em; }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 
@@ -107,7 +107,7 @@
 
     .hero .frame { padding-block: clamp(4rem, 10vw, 8rem); }
 
-    h1, h2, h3 {
+    h1, h2, h3, h4 {
       font-family: var(--serif);
       font-weight: 400;
     }
@@ -154,11 +154,17 @@
       line-height: 1.06;
     }
 
+    .investment-group-title {
+      margin-top: clamp(1.6rem, 4vw, 2.5rem);
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      line-height: 1.2;
+    }
+
     .investments {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1px;
-      margin: clamp(1.6rem, 4vw, 2.5rem) 0 1.25rem;
+      margin: .85rem 0 1.25rem;
       padding: 0;
       border-block: 1px solid var(--line);
       background: var(--line);
@@ -172,7 +178,18 @@
 
     .investment:nth-child(odd) { padding-inline-start: 0; }
 
-    .investment h3 {
+    .investment-logo {
+      display: block;
+      width: min(10rem, 100%);
+      height: 3.75rem;
+      margin-bottom: .85rem;
+      object-fit: contain;
+      object-position: left center;
+      filter: grayscale(1);
+      mix-blend-mode: multiply;
+    }
+
+    .investment h4 {
       font-size: clamp(1.7rem, 3.1vw, 2.5rem);
       line-height: 1.14;
       letter-spacing: -.035em;
@@ -242,24 +259,30 @@
 
     <section class="frame section" id="inversiones" aria-labelledby="titulo-inversiones">
       <h2 id="titulo-inversiones">Inversiones</h2>
-      <ul class="investments" role="list">
+      <h3 class="investment-group-title" id="titulo-fundadas">Empresas fundadas</h3>
+      <ul class="investments" role="list" aria-labelledby="titulo-fundadas">
         <li class="investment">
-          <h3>Acilia</h3>
-          <p>Empresa de desarrollo de software de calidad fundada por Pentecóntera. Tras su adquisición, se integró en Sngular.</p>
+          <img class="investment-logo" src="assets/investments/acilia.png" width="2223" height="743" alt="" loading="lazy" decoding="async">
+          <h4>Acilia</h4>
+          <p>Empresa de desarrollo de software de calidad. Tras su adquisición, se integró en Sngular.</p>
         </li>
         <li class="investment">
-          <h3>PascalBox</h3>
-          <p>Participación</p>
-          <p>Fabrica un producto innovador para mantener las cualidades de las pelotas de pádel.</p>
-        </li>
-        <li class="investment">
-          <h3>ArithConcepts</h3>
-          <p>Participación</p>
+          <img class="investment-logo" src="assets/investments/arith-concepts.webp" width="695" height="288" alt="" loading="lazy" decoding="async">
+          <h4>Arith Concepts</h4>
           <p>Laboratorio que impulsa negocios innovadores.</p>
         </li>
+      </ul>
+      <h3 class="investment-group-title" id="titulo-participaciones">Participaciones</h3>
+      <ul class="investments" role="list" aria-labelledby="titulo-participaciones">
         <li class="investment">
-          <h3>WeAreMexikans</h3>
+          <img class="investment-logo" src="assets/investments/wearemexikans.svg" width="512" height="137" alt="" loading="lazy" decoding="async">
+          <h4>We Are Mexikans</h4>
           <p>Implanta una red de clínicas veterinarias en México.</p>
+        </li>
+        <li class="investment">
+          <img class="investment-logo" src="assets/investments/pascalbox.png" width="390" height="95" alt="" loading="lazy" decoding="async">
+          <h4>PascalBox</h4>
+          <p>Fabrica un producto innovador para mantener las cualidades de las pelotas de pádel.</p>
         </li>
       </ul>
       <p class="portfolio-note">Pentecóntera también cuenta con otras inversiones.</p>
