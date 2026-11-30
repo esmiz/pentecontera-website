@@ -189,6 +189,8 @@
       mix-blend-mode: multiply;
     }
 
+    .investment-logo-acilia { filter: grayscale(1) invert(1); }
+
     .investment h4 {
       font-size: clamp(1.7rem, 3.1vw, 2.5rem);
       line-height: 1.14;
@@ -202,6 +204,15 @@
     }
 
     .investment p, .portfolio-note { color: var(--muted); }
+
+    .investment-press {
+      display: grid;
+      gap: .3rem;
+      margin: .75rem 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: .9rem;
+    }
 
     .contact {
       background: #e5eef0;
@@ -262,9 +273,13 @@
       <h3 class="investment-group-title" id="titulo-fundadas">Empresas fundadas</h3>
       <ul class="investments" role="list" aria-labelledby="titulo-fundadas">
         <li class="investment">
-          <img class="investment-logo" src="assets/investments/acilia.png" width="2223" height="743" alt="" loading="lazy" decoding="async">
+          <img class="investment-logo investment-logo-acilia" src="assets/investments/acilia.svg" width="139" height="43" alt="" loading="lazy" decoding="async">
           <h4>Acilia</h4>
-          <p>Empresa de desarrollo de software de calidad. Tras su adquisición, se integró en Sngular.</p>
+          <p>Empresa de desarrollo de software de calidad. Sngular la adquirió e integró en 2022.</p>
+          <ul class="investment-press" role="list" aria-label="La venta de Acilia en prensa">
+            <li><a href="https://www.businessinsider.es/tecnologia/startups-espanolas-2022-mayores-exits-ano-1167330">Business Insider · Los mayores exits de 2022</a></li>
+            <li><a href="https://www.europapress.es/economia/noticia-sngular-adquiere-acilia-26-millones-segunda-compra-semana-20220127170025.html">Europa Press · Sngular adquiere Acilia</a></li>
+          </ul>
         </li>
         <li class="investment">
           <img class="investment-logo" src="assets/investments/arith-concepts.webp" width="695" height="288" alt="" loading="lazy" decoding="async">
