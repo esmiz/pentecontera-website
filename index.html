@@ -32,7 +32,7 @@
       font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
     }
 
-    h1, h2, h3, h4, p { margin: 0; }
+    h1, h2, h3, p { margin: 0; }
     a { color: inherit; text-underline-offset: .22em; }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
 
@@ -107,7 +107,7 @@
 
     .hero .frame { padding-block: clamp(4rem, 10vw, 8rem); }
 
-    h1, h2, h3, h4 {
+    h1, h2, h3 {
       font-family: var(--serif);
       font-weight: 400;
     }
@@ -172,6 +172,8 @@
     }
 
     .investment {
+      display: flex;
+      flex-direction: column;
       padding: 1.7rem clamp(1rem, 4vw, 2.25rem);
       background: var(--paper);
     }
@@ -191,27 +193,22 @@
 
     .investment-logo-acilia { filter: grayscale(1) invert(1); }
 
-    .investment h4 {
-      font-size: clamp(1.7rem, 3.1vw, 2.5rem);
-      line-height: 1.14;
-      letter-spacing: -.035em;
-      overflow-wrap: anywhere;
-    }
-
-    .investment p {
-      max-width: 42ch;
-      margin-top: .4rem;
-    }
-
+    .investment p { max-width: 48ch; }
     .investment p, .portfolio-note { color: var(--muted); }
+    .investment strong { color: var(--ink); }
+
+    .investment-footer {
+      margin-top: auto;
+      padding-top: .85rem;
+      font-size: .9rem;
+    }
 
     .investment-press {
       display: grid;
       gap: .3rem;
-      margin: .75rem 0 0;
+      margin: 0;
       padding: 0;
       list-style: none;
-      font-size: .9rem;
     }
 
     .contact {
@@ -274,30 +271,31 @@
       <ul class="investments" role="list" aria-labelledby="titulo-fundadas">
         <li class="investment">
           <img class="investment-logo investment-logo-acilia" src="assets/investments/acilia.svg" width="139" height="43" alt="" loading="lazy" decoding="async">
-          <h4>Acilia</h4>
-          <p>Empresa de desarrollo de software de calidad. Sngular la adquirió e integró en 2022.</p>
-          <ul class="investment-press" role="list" aria-label="La venta de Acilia en prensa">
-            <li><a href="https://www.businessinsider.es/tecnologia/startups-espanolas-2022-mayores-exits-ano-1167330">Business Insider · Los mayores exits de 2022</a></li>
-            <li><a href="https://www.europapress.es/economia/noticia-sngular-adquiere-acilia-26-millones-segunda-compra-semana-20220127170025.html">Europa Press · Sngular adquiere Acilia</a></li>
-          </ul>
+          <p>En <strong>Acilia Software</strong> desarrollábamos aplicaciones web y móviles a medida para empresas que tenían en internet un canal clave. Trabajamos con clientes como LaLiga, National Geographic y Condé Nast. En 2022, Sngular adquirió la compañía y la integró en su grupo.</p>
+          <div class="investment-footer">
+            <ul class="investment-press" role="list" aria-label="La venta de Acilia en prensa">
+              <li><a href="https://www.businessinsider.es/tecnologia/startups-espanolas-2022-mayores-exits-ano-1167330">Business Insider · Los mayores exits de 2022</a></li>
+              <li><a href="https://www.europapress.es/economia/noticia-sngular-adquiere-acilia-26-millones-segunda-compra-semana-20220127170025.html">Europa Press · Sngular adquiere Acilia</a></li>
+            </ul>
+          </div>
         </li>
         <li class="investment">
           <img class="investment-logo" src="assets/investments/arith-concepts.webp" width="695" height="288" alt="" loading="lazy" decoding="async">
-          <h4><a href="https://arith.cc/">Arith Concepts</a></h4>
-          <p>Laboratorio que impulsa negocios innovadores.</p>
+          <p>En <strong>Arith Concepts</strong> probamos ideas de negocio desarrollando productos digitales propios. Entre los proyectos del laboratorio están Quiniela15, una comunidad de fútbol y quinielas, y LlevaTilde, un recurso para aprender las reglas de acentuación del español.</p>
+          <div class="investment-footer"><a href="https://arith.cc/">Web de Arith Concepts</a></div>
         </li>
       </ul>
       <h3 class="investment-group-title" id="titulo-participaciones">Participaciones</h3>
       <ul class="investments" role="list" aria-labelledby="titulo-participaciones">
         <li class="investment">
           <img class="investment-logo" src="assets/investments/wearemexikans.svg" width="512" height="137" alt="" loading="lazy" decoding="async">
-          <h4><a href="https://wearemexikans.mx/">We Are Mexikans</a></h4>
-          <p>Implanta una red de clínicas veterinarias en México.</p>
+          <p>En <strong>We Are Mexikans</strong> construyen una red de clínicas y hospitales veterinarios en México. El equipo apoya a los centros en la gestión diaria para que puedan centrarse en la atención clínica. La Clínica Veterinaria del Bosque y el Hospital Veterinario Empire ya forman parte de la red.</p>
+          <div class="investment-footer"><a href="https://wearemexikans.mx/">Web de WeAreMexikans</a></div>
         </li>
         <li class="investment">
           <img class="investment-logo" src="assets/investments/pascalbox.png" width="390" height="95" alt="" loading="lazy" decoding="async">
-          <h4><a href="https://pascalbox.com/">PascalBox</a></h4>
-          <p>Fabrica un producto innovador para mantener las cualidades de las pelotas de pádel.</p>
+          <p>En <strong>PascalBox</strong> diseñan y fabrican presurizadores para pelotas de pádel y tenis. Los dispositivos mantienen las pelotas bajo presión entre partidos para conservar o recuperar su rebote. Su gama incluye modelos de uso particular y otros de mayor capacidad para uso profesional.</p>
+          <div class="investment-footer"><a href="https://pascalbox.com/">Web de PascalBox</a></div>
         </li>
       </ul>
       <p class="portfolio-note">Pentecóntera también cuenta con otras inversiones.</p>
