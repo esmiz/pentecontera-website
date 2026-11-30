@@ -70,8 +70,10 @@
 
     .brand img {
       display: block;
-      width: clamp(7.5rem, 21vw, 11rem);
+      width: clamp(7.5rem, 30vw, 13.5rem);
       height: auto;
+      aspect-ratio: 6 / 1;
+      object-fit: cover;
     }
 
     .nav {
@@ -98,9 +100,9 @@
       z-index: -1;
       inset: 0;
       background:
-        linear-gradient(90deg, var(--deep) 15%, transparent 100%),
-        repeating-radial-gradient(ellipse at 108% 108%, transparent 0 2.3rem, #bbd9e224 2.35rem 2.41rem),
-        radial-gradient(ellipse at 100% 100%, #356374, transparent 75%);
+        linear-gradient(105deg, var(--deep) 5%, #102a33e6 28%, #102a334d 59%, transparent 92%),
+        repeating-radial-gradient(ellipse at 106% 112%, transparent 0 2.55rem, #bbd9e252 2.56rem 2.65rem),
+        radial-gradient(ellipse at 100% 100%, #438093, #285466 48%, var(--deep) 88%);
     }
 
     .hero .frame { padding-block: clamp(4rem, 10vw, 8rem); }
@@ -201,7 +203,7 @@
     }
 
     @media (max-width: 43rem) {
-      .hero::before { opacity: .65; }
+      .hero::before { opacity: .82; }
       .investments { grid-template-columns: 1fr; }
       .investment { padding: 1.25rem 0; }
       .investment + .investment {
@@ -215,7 +217,7 @@
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
   <header class="frame masthead">
     <a class="brand" href="./">
-      <img src="pentecontera-logo.png" alt="Pentecóntera, inicio" width="1006" height="242">
+      <img src="pentecontera-logo-editorial.png" alt="Pentecóntera, inicio" width="2172" height="724">
     </a>
     <nav class="nav" aria-label="Navegación principal">
       <a href="#inversiones">Inversiones</a>
